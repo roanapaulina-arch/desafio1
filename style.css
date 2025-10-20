@@ -1,0 +1,189 @@
+body {
+  font-family: 'Open Sans', sans-serif;
+  background-color: var(--platinum);
+  color: var(--outer-space);
+  margin: 0;
+}
+
+:root {
+  --white: #FFF;
+  --blue-bell: #A491D2;
+  --dark-jungle: #1B1F21;
+  --platinum: #E8EBE4;
+  --soap: #CDC3E6;
+  --outer-space: #444749;
+  --gray: #BEC1BB;
+  --pale-lavender: #D4DCFF;
+  --old-silver: #828485;
+}
+
+h2 {
+  font-family: 'Roboto', sans-serif;
+  font-size: 45px;
+}
+
+.container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.principal {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #FFF;
+  padding: 2rem;
+}
+
+.estado-usuario {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 0.5rem;
+  background-color: var(--white);
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.info-estado {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  flex-grow: 1;
+  margin-left: 1rem;
+}
+
+.iconos {
+  display: flex;
+  gap: 0.5rem;
+  margin-left: auto;
+}
+
+.iconos i {
+  font-size: 18px;
+  color: var(--gray);
+  cursor: pointer;
+}
+
+.avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.nombre {
+  font-weight: bold;
+  margin: 0;
+  font-size: 16px;
+  color: var(--dark-jungle);
+}
+
+.activo {
+  font-size: 14px;
+  color: var(--old-silver);
+  margin: 0;
+}
+
+.nuevo-chat {
+  display: block;
+  margin: 1rem auto;
+  padding: 0.6rem 1.2rem;
+  background-color: var(--blue-bell);
+  color: var(--white);
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  text-align: center;
+}
+
+.nuevo-chat:hover {
+  background-color: var(--soap);
+}
+
+.lista-contactos {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.contacto {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.3rem 0;
+  border-bottom: 1px solid var(--gray);
+}
+
+.mensaje-central {
+  text-align: center;
+  max-width: 400px;
+}
+
+.imagen-networking {
+  width: 200px;
+  max-width: 100%;
+  margin-bottom: 1rem;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+   h2 {
+    font-size: 32px;
+  }
+
+  .nombre {
+    font-size: 14px;
+  }
+
+  .activo {
+    font-size: 12px;
+  }
+
+  .container {
+    flex-direction: column;
+  }
+
+  .contactos {
+    width: 100%;
+    flex: none;
+    margin-bottom: 1rem;
+  }
+
+  .principal {
+    padding: 1rem;
+  }
+
+  .estado-usuario {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .imagen-networking {
+    width: 100%;
+    max-width: 180px;
+  }
+  
+  .nuevo-chat {
+  width: 100%;
+  max-width: 200px;
+}
+}
+
+
+
+
+
+
+
